@@ -1,0 +1,99 @@
+.banner {
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.banner img {
+    width: 100%;
+    max-height: 350px;
+}
+
+.banner {
+    aspect-ratio: 2.0;
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 3.48;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30%;
+    justify-content: center;
+    font-size: small;
+
+
+}
+
+h2 {
+    font-size: 35px;
+}
+
+.card {
+    top: 80px;
+    width: 348px;
+    height: 500px;
+    background-color: #F0E6D5;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    margin-bottom: 100px;
+    box-shadow: 0 4px 4px 2px #00000025;
+    font-family: "Italiana", sans-serif;
+
+}
+
+.card img {
+    width: 100%;
+
+
+
+}
+
+.card p,
+.card span {
+    font-size: 30px;
+    width: 90%;
+}
+
+.secao_cards {
+    width: calc(100% - 360PX);
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10%;
+
+}
+
+.whatsapp {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  transition: transform 0.5s ease-in-out
+    filter 0.5s ease-in-out;
+}
+
+.whatsapp img {
+  width: 80px;
+  filter: drop-shadow(0 5px 1px #00000025);
+}
+
+.whatsapp:hover {
+  transform: scale(1.2);
+  filter: drop-shadow(0 10px 2px #00000025);
+}
+
+@media screen and (max-width: 600px) {
+
+    .container_cabecalho {
+        display: flex;
+        justify-content: space-between;
+        max-width: 300px;
+
+
+    }
+}

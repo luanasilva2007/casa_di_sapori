@@ -1,0 +1,58 @@
+{
+  "users": [
+    {
+      "email": "casadisapori@bolos.com",
+      "senha": "1234"
+    }
+  ],
+  "pizzas": [
+    {
+      "nome": "Pepperoni",
+      "categorias": ["pizza"],
+      "descricao": "Pizza clássica com molho de tomate artesanal, mussarela derretida e fatias generosas de pepperoni crocante.",
+      "imagens": ["pizza1.png"],
+      "preco": 84.99,
+      "id": 1
+    },
+    {
+      "nome": "Brigadeiro",
+      "categorias": ["pizza"],
+      "descricao": "Pizza doce coberta com delicioso brigadeiro cremoso e raspas de chocolate meio amargo.",
+      "imagens": ["pizza2.png"],
+      "preco": 87.99,
+      "id": 2
+    },
+    {
+      "nome": "Sensação",
+      "categorias": ["pizza"],
+      "descricao": "Pizza doce irresistível com base de chocolate e cobertura de morangos frescos.",
+      "imagens": ["pizza3.png"],
+      "preco": 84.99,
+      "id": 3
+    },
+    {
+      "nome": "Quatro Queijos",
+      "categorias": ["pizza"],
+      "descricao": "Mistura perfeita de mussarela, gorgonzola, parmesão e catupiry sobre massa fina e crocante.",
+      "imagens": ["pizza4.png"],
+      "preco": 87.99,
+      "id": 4
+    },
+    {
+      "nome": "Frango",
+      "categorias": ["pizza"],
+      "descricao": "Pizza com frango desfiado temperado e catupiry cremoso sobre uma massa artesanal leve.",
+      "imagens": ["pizza5.png"],
+      "preco": 84.99,
+      "id": 5
+    },
+    {
+      "nome": "M&M's",
+      "categorias": ["pizza"],
+      "descricao": "Pizza divertida coberta com chocolate e confeitos coloridos tipo M&M’s, adorada por todos.",
+      "imagens": ["pizza6.png"],
+      "preco": 87.99,
+      "id": 6
+    }
+  ]
+}
