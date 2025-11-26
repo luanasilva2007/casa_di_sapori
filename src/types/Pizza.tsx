@@ -1,4 +1,5 @@
 export interface Pizza{
+    imagem: any;
     nome: string;
     categorias:string[];
     descricao: string;

@@ -1,5 +1,6 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom"
-import Produtos from "./pages/Produtos/Produtos"
+import Pizzas from "./pages/Pizzas/Pizzas"
+import Home from "./pages/Home/Home"
 
 function App() {
 
@@ -8,7 +9,9 @@ function App() {
     <>
       <BrowserRouter>
         <Routes>
-          <Route path="/produtos" element={<Produtos />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/Pizzas" element={<Pizzas />} />
+          <Route path="/Pizzas/pesquisa" element={<Pizzas />} />
         </Routes>
       </BrowserRouter>
     </>
